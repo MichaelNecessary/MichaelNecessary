@@ -56,5 +56,4 @@ You can see my other game dev projects in my pinned repos.
 ---
 
 ## 📫 Get in Touch
-- LinkedIn: https://www.linkedin.com/in/michal-konieczny-2a7842194  
-- Email: mkonieczny2014@gmail.com
+- LinkedIn: https://www.linkedin.com/in/michal-konieczny-2a7842194
